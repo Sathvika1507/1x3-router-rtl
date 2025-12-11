@@ -1,0 +1,18 @@
+# ======================================
+# Ignore build and simulation outputs
+# ======================================
+
+# Icarus Verilog / simulation
+build/
+waves/*.vcd
+*.vvp
+*.out
+*.log
+*.exe
+*.wlf
+
+# ModelSim / Questa
+work/
+
+# macOS files
+.DS_Store
