@@ -122,3 +122,4 @@ gtkwave sim/waves/sync_tb.vcd
 
 **Sathvika**  
 RTL Design & Verification Enthusiast
+# 1x3-router-rtl
